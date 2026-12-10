@@ -1,3 +1,5 @@
+> **Moved.** The site's source now lives in [rdpujari/sushruta](https://github.com/rdpujari/sushruta), folder [`website/`](https://github.com/rdpujari/sushruta/tree/main/website), with its history. This repository is archived and read-only; its tags `v1.0` to `v1.3` stay as the source of those releases.
+
 # Sushruta website
 
 This folder (`website/` in [rdpujari/sushruta](https://github.com/rdpujari/sushruta)) is the source of the project site. Run every command below from this folder.
